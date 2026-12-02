@@ -40,11 +40,12 @@
 3. WLAN - A Wireless Local Area Network connects devices in a small geographical area but utilizes radio waves over cable.
 4. WMN - Wireless Mesh Networks extend the coverage of signal strength throughout the area by APs repeating the signal or directing traffic to the main node.
 5. MAN - A Metropolitan Area Network is a network that spans across a campus or a city, utilizing wireless or fiber optics.
-6. WAN - A Wide Area Network connects two or more distinct locations that span a large geographical area. Example (Tokyo, Japan -> Washington, DC )
+   - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c5aef219-87c2-4730-94e8-3ad2bc0b6eb7" />
+7. WAN - A Wide Area Network connects two or more distinct locations that span a large geographical area. Example (Tokyo, Japan -> Washington, DC )
    - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a589ebae-85d8-40d2-adf8-031f9a7659e4" />
 8. NAS - Network Attached Storage is a local file-level storage device on a network.
    - <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/6abf21bb-bc9c-4a08-9467-8a00736b512e" />
-9. SAN - Storage Area Network is enterprise-level storage with high performance and scalable architecture.
+9. SAN - Storage Area Network is enterprise-level storage with high performance and a scalable architecture.
    - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/6278e1f6-17be-44b7-a8d2-77d2f6e78a17" />
 
 ### Network Reliability
