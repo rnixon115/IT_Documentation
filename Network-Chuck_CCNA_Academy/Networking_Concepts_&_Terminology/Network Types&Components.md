@@ -42,7 +42,8 @@
 5. MAN - A Metropolitan Area Network is a network that spans across a campus or a city, utilizing wireless or fiber optics.
 6. WAN - A Wide Area Network connects two or more distinct locations that span a large geographical area. Example (Tokyo, Japan -> Washington, DC )
 7. NAS - Network Attached Storage is a local file-level storage device on a network.
-8. SAN - Storage Area Network is enterprise-level storage with high performance and scalable architecture.
+   - <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/6abf21bb-bc9c-4a08-9467-8a00736b512e" />
+9. SAN - Storage Area Network is enterprise-level storage with high performance and scalable architecture.
    - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/6278e1f6-17be-44b7-a8d2-77d2f6e78a17" />
 
 ### Network Reliability
