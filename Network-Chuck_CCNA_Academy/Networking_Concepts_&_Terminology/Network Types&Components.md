@@ -38,8 +38,10 @@
 1. PAN - A Personal Area Network connects devices through Bluetooth (802.15). Devices such as keyboards, mice, speakers, earbuds, smartphones, and printers can connect to personal devices over a short distance.
 2. LAN - A Local Area Network connects devices through Ethernet (802.3) instead of wirelessly (802.11). A LAN covers a small geographical area and is owned by a homeowner, IT department, SOHO, etc.
 3. WLAN - A Wireless Local Area Network connects devices in a small geographical area but utilizes radio waves over cable.
-4. WMN - Wireless Mesh Networks extend the coverage of signal strength throughout the area by APs repeating the signal or directing traffic to the main node.
-5. MAN - A Metropolitan Area Network is a network that spans across a campus or a city, utilizing wireless or fiber optics.
+   - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/784b005d-1a86-424e-9bc1-72e463364a1b" />
+5. WMN - Wireless Mesh Networks extend the coverage of signal strength throughout the area by APs repeating the signal or directing traffic to the main node.
+   - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/addc83eb-71b1-41f2-a937-6b4521f06c57" />
+6. MAN - A Metropolitan Area Network is a network that spans across a campus or a city, utilizing wireless or fiber optics.
    - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c5aef219-87c2-4730-94e8-3ad2bc0b6eb7" />
 7. WAN - A Wide Area Network connects two or more distinct locations that span a large geographical area. Example (Tokyo, Japan -> Washington, DC )
    - <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a589ebae-85d8-40d2-adf8-031f9a7659e4" />
