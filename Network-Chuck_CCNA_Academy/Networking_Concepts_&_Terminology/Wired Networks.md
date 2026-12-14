@@ -42,7 +42,15 @@ CSMA/CD stands for Carrier Sense Multiple Access / Collision Detection. It is us
 - Unlike copper cable, fiber-optic cable isn't sensitive to electromagnetic interference or radio-frequency interference. Fiber optics utilizes light pulses that get converted into electrical signals. Vice versa, electrical signals are converted into light pulses to travel long distances.
 - Fiber optics has impressive distances; light pulses create a clearer signal and greater bandwidth than copper.
 - Fiber optics is susceptible to sharp bends and a bad actor tapping the line. Servicing fiber optics requires a specialist to splice and terminate the cable.
-- The Telecommunications Industry Association (TIA) and Electronic Industries Alliance (EIA) labeled the TIA/EIA-598-C standard number for fiber optics. 
+- The Telecommunications Industry Association (TIA) and Electronic Industries Alliance (EIA) labeled the TIA/EIA-598-C standard number for fiber optics.
+
+##### The phyiscal layer is about the *hardware instead of software*, so, problems can consist of:
+1. Fixing cables / replacing cables
+2. Crimping
+3. Punching down
+4. Running a loopback test
+5. Swapping Network Interface cards
+6. etc
   
 
 
