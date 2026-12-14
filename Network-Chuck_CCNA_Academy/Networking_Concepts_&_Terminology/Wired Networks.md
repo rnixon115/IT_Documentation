@@ -44,6 +44,10 @@ CSMA/CD stands for Carrier Sense Multiple Access / Collision Detection. It is us
 - Fiber optics is susceptible to sharp bends and a bad actor tapping the line. Servicing fiber optics requires a specialist to splice and terminate the cable.
 - The Telecommunications Industry Association (TIA) and Electronic Industries Alliance (EIA) labeled the TIA/EIA-598-C standard number for fiber optics.
 
+##### Bit synchronization 
+- Bit synchronization is important because both the sender and receiver need to stay in time with each other,
+so that the receiver knows when each bit begins and ends.
+
 ##### The phyiscal layer is about the *hardware instead of software*, so, problems can consist of:
 1. Fixing cables / replacing cables
 2. Crimping
