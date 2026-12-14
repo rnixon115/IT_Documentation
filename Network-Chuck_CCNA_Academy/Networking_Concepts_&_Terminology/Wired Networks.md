@@ -11,6 +11,16 @@
 - EIA (Electronics Industries Alliance)/TIA (Telecommunications Industry Association)-232, 449, 530: Standards defining electrical characteristics for data communication equipment.
 - DSL (Digital Subscriber Line), ISDN (Integrated Services Digital Network), T1/E1 (T1 & E1 are phone lines. T1 in North America and E1 in Europe): Standards for various types of telecommunication carrier lines.
 
+##### Switch Vs a Hub
+| Feature | Hub |   Switch  |
+| ----------- | ----------- | ----------- |
+| OSI-Layer | Physical-Layer | Data-Link Layer |
+| Data Unit Handling | Raw Bits | Frames |
+| Traffic Forwarding | Broadcasting (All) | Unicasting (Single) |
+| Collision Domain | Single large domain for all ports | Separate domain for each port |
+| Mode | Half-Duplex (Means 1-way) | Full-Duplex (Both Ways) |
+| Intelligence | A Simple Repeater | Remembers MAC Addresses |
+
 ##### Media Access Control
 
 - A wired LAN utilizes the Media Access Control (MAC) address, which is a unique 48-bit address assigned to a network interface card.
@@ -27,8 +37,6 @@ CSMA/CD stands for Carrier Sense Multiple Access / Collision Detection. It is us
 
 - When a computer needs to know who has this IP address, it'll broadcast out a message asking (BROADCAST @ the DATA-LINK LAYER), "Who has 192.168.0.8? Tell 192.168.0.69"
 - <img width="1238" height="195" alt="image" src="https://github.com/user-attachments/assets/a5d04cb5-513d-4339-bf03-3e05d125301b" />
-
-
 
 ##### Ethernet Cabling
 
