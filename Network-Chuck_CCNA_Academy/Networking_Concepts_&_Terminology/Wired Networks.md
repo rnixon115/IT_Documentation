@@ -12,6 +12,9 @@
 - A device can have multiple Media Access Control cards that can be plugged into the same LAN or be utilized for another network.
 - When it comes to networking and delivery, it's about identifying devices and knowing where to send the frame or packet.
 - The 48-bit address is represented in hexadecimal format.
+
+##### What does CSMA/CD mean?
+CSMA/CD stands for Carrier Sense Multiple Access / Collision Detection. It is used in network environments where multiple devices share the same cable, such as with hubs or shared Ethernet segments. The device's NIC, or Network Interface Card, needs to know who should send data at what time. CSMA/CD determines which computer should use the shared cable at a time
   
 ##### Address Resolution Protocol (ARP) 
 
