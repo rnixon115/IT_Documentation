@@ -4,6 +4,13 @@
 
 - A wired LAN consists of Ethernet cables, workstations, servers, office printers, switches, and routers.
 
+#### Physical Layer Standards & Protocols 
+- IEEE (Institute of Electrical and Electronics Engineers) 802.3 (**Ethernet**): 802.3 is the standard for wired Ethernet.
+- RS-232: Is a standard serial communication interface
+- USB (Universal Serial Bus): Is a standard for modern computer peripheral connections.
+- EIA (Electronics Industries Alliance)/TIA (Telecommunications Industry Association)-232, 449, 530: Standards defining electrical characteristics for data communication equipment.
+- DSL (Digital Subscriber Line), ISDN (Integrated Services Digital Network), T1/E1 (T1 & E1 are phone lines. T1 in North America and E1 in Europe): Standards for various types of telecommunication carrier lines.
+
 ##### Media Access Control
 
 - A wired LAN utilizes the Media Access Control (MAC) address, which is a unique 48-bit address assigned to a network interface card.
