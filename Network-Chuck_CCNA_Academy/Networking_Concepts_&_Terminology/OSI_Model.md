@@ -7,13 +7,15 @@ We don't use the OSI protocol suite because the TCP/IP suite is common in the IT
 Protocols and Layers
 There are unique protocols in each layer of the OSI model
 ##### There are 7 layers, starting at the top:
-7. Application
-6. Presentation
-5. Session
-4. Transport
-3. Network
-2. Data Link
-1. Physical
+<ol start="7" reverse> 
+  <li>7. Application</li>
+  <li>6. Presentation</li>
+  <li>5. Session</li>
+  <li>4. Transport</li>
+  <li>3. Network</li>
+  <li>2. Data Link</li>
+  <li>1. Physical</li>
+</ol>
 ##### An easy way to remember the OSI Model is by using a mnemonic. So,
 7. Aldi's
 6. Presents
