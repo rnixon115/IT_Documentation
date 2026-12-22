@@ -80,6 +80,20 @@ Radio Channels & Bands: Specific frequencies (2.4 GHz, 5 GHz, or 6 GHz) divided 
 3. Security Components
 Encryption & Authentication (WPA2 / WPA3): Protects wireless traffic from eavesdropping and verifies authorized users (using a pre-shared key or an enterprise RADIUS server via 802.1X).
 
+#### Bluetooth Components
+
+1. Hardware Components
+Bluetooth Radio / Transceiver: Sends and receives 2.4 GHz radio signals using Frequency-Hopping Spread Spectrum (FHSS).
+Antenna: Radiates and captures the 2.4 GHz RF waves (usually built into the device's PCB or chassis).
+Baseband / Link Controller: Handles low-level timing, frequency hopping, packet framing, error correction, and pairing/encryption.
+2. Software & Protocol Components
+Bluetooth Protocol Stack: Software layers (such as L2CAP, RFCOMM, and GATT for BLE) that translate application data into packets the radio can transmit.
+Bluetooth Profiles: Standardized rules that define how devices communicate for specific use cases (e.g., A2DP for stereo audio, HFP for hands-free calling, HID for keyboards/mice).
+Host Controller Interface (HCI): The bridge between the device's operating system (host) and the Bluetooth hardware (controller).
+3. Network Roles (Piconet)
+Central / Master (or Host): Initiates connections and controls timing/frequency hopping (e.g., your smartphone or laptop).
+Peripheral / Slave (or Client): Advertises its presence and responds to the central device (e.g., wireless earbuds, smartwatch, or keyboard).
+
 
 ![image](https://github.com/user-attachments/assets/6db4f7dc-49df-4a59-a6d6-251aea7733a7)
 
