@@ -94,6 +94,20 @@ Host Controller Interface (HCI): The bridge between the device's operating syste
 Central / Master (or Host): Initiates connections and controls timing/frequency hopping (e.g., your smartphone or laptop).
 Peripheral / Slave (or Client): Advertises its presence and responds to the central device (e.g., wireless earbuds, smartwatch, or keyboard).
 
+#### Cellular Components
+
+1. User Equipment (UE)
+Mobile Device: Smartphones, tablets, or cellular modems containing a cellular radio transceiver and antenna.
+SIM / eSIM (Subscriber Identity Module): Stores the user's unique identity (IMSI) and authentication keys so the carrier can verify and bill the subscriber.
+2. Radio Access Network (RAN)
+Cell Tower / Base Station (eNodeB for 4G, gNodeB for 5G): Transmits and receives radio signals to/from mobile devices within a geographic "cell."
+Antennas & Remote Radio Heads (RRH): Mounted on towers or buildings to provide directional or omnidirectional coverage across specific frequency bands.
+Backhaul: High-speed fiber-optic (or microwave) links connecting cell towers back to the carrier's core network.
+3. Core Network (EPC for 4G, 5GC for 5G)
+Authentication & Subscriber Database (HSS / UDM): Verifies SIM credentials, manages user profiles, and tracks which cell tower a device is currently connected to.
+Mobility Management (MME / AMF): Handles handoffs (seamlessly transferring your connection from one cell tower to the next as you move).
+Gateways (SGW/PGW / UPF): Routes data traffic between the cellular network and the public internet or voice networks.
+
 
 ![image](https://github.com/user-attachments/assets/6db4f7dc-49df-4a59-a6d6-251aea7733a7)
 
