@@ -57,7 +57,14 @@
 | ISO/IEC 15693 | 13.56 MHz | Vicinity card standard supporting slightly longer read ranges (up to ~1 meter) for inventory, library tags, and tracking |
 | FeliCa (JIS X 6319-4) | 13.56 MHz | High-speed contactless smart card standard (212 / 424 kbps) widely used in transit and mobile payments in Japan/Asia |
 
+### Zigbee Standard
 
+| Zigbee Standard | Radio Frequency | Description |
+| --- | --- | --- |
+| IEEE 802.15.4 | 2.4 GHz (global), 915 MHz (Americas), 868 MHz (Europe) | Foundational physical (PHY) and MAC layer standard for low-rate, low-power Wireless Personal Area Networks (LR-WPAN) |
+| Zigbee 1.0 / 2006 / 2007 (PRO) | 2.4 GHz / Sub-GHz | Added mesh networking, AES-128 encryption, and larger network scaling for home automation and industrial sensors |
+| Zigbee 3.0 | 2.4 GHz (250 kbps) | Unified standard combining previous Zigbee profiles (Home Automation, Light Link, etc.) for cross-brand IoT interoperability |
+| Zigbee Green Power | 2.4 GHz | Ultra-low-power extension designed for battery-free, energy-harvesting devices like kinetic light switches and sensors |
 
 #### WLAN Components
 
