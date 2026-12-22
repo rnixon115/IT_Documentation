@@ -25,6 +25,18 @@
 | 802.11ax | 2.4 GHz & 5 GHz | Also known as Wi-Fi 6 or High-Efficiency Wireless (HEW), improved power efficiency, higher transmission rates, increased capacity, and handles many connected devices; uses 2.4 GHz, 5 GHz, or 1 GHz to 7 GHz when available; Wi-Fi 6E adds 6 GHz band to assist throughput in dense Wi-Fi areas |
 | 802.11be | 2.4 GHz, 5 GHz, & 6 GHz | Also known as Wi-Fi 7 or Extremely High Throughput (EHT), delivers low latency, faster speeds, and reliability for AR/VR or 8K video |
 
+### 802.15.1 Standard
+
+| Bluetooth Standard / Version | Radio Frequency | Description |
+| --- | --- | --- |
+| IEEE 802.15.1 (Bluetooth 1.x) | 2.4 GHz | Original WPAN standard with speeds up to ~1 Mbps and typical range of ~10m |
+| Bluetooth 2.0 + EDR | 2.4 GHz | Added Enhanced Data Rate (EDR), increasing speeds up to 3 Mbps and reducing power consumption |
+| Bluetooth 3.0 + HS | 2.4 GHz (+ 5 GHz via 802.11) | High Speed (HS) mode capable of up to 24 Mbps by offloading large transfers to Wi-Fi |
+| Bluetooth 4.0 – 4.2 (BLE) | 2.4 GHz | Introduced Bluetooth Low Energy (BLE) for low-power IoT devices, wearables, and sensors |
+| Bluetooth 5.0 | 2.4 GHz | Doubled BLE speed (up to 2 Mbps), quadrupled range (up to ~240m line-of-sight), and 8x broadcast capacity |
+| Bluetooth 5.1 – 5.4 | 2.4 GHz | Added direction finding (AoA/AoD), LE Audio (LC3 codec, Auracast), and improved power/security for IoT |
+| Bluetooth 6.0 | 2.4 GHz | Added Channel Sounding for centimeter-level distance measurement and improved device tracking |
+
 #### WLAN Components
 
 1. End device with the capability to connect to Wi-Fi with a transmitter and a receiver.
