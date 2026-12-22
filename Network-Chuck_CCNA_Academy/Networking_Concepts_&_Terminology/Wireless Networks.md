@@ -37,6 +37,16 @@
 | Bluetooth 5.1 – 5.4 | 2.4 GHz | Added direction finding (AoA/AoD), LE Audio (LC3 codec, Auracast), and improved power/security for IoT |
 | Bluetooth 6.0 | 2.4 GHz | Added Channel Sounding for centimeter-level distance measurement and improved device tracking |
 
+### Cellular Standards
+
+| Cellular Standard / Generation | Radio Frequency | Description |
+| --- | --- | --- |
+| 1G (AMPS / NMT) | ~800 – 900 MHz | First-generation analog cellular network; voice-only with no encryption and low capacity |
+| 2G (GSM / CDMA) | 850 / 900 / 1800 / 1900 MHz | Digital cellular introducing SMS text messaging, basic encryption, and early low-speed data (GPRS/EDGE) |
+| 3G (UMTS / HSPA / CDMA2000) | 850 / 900 / 1700 / 1900 / 2100 MHz | Enabled mobile broadband (Mbps speeds), video calling, and early smartphone internet access |
+| 4G (LTE / LTE-Advanced) | 600 MHz – 2.6 GHz (varies by region) | All-IP packet-switched network delivering high-speed mobile broadband (tens to hundreds of Mbps) and low latency |
+| 5G (5G NR - New Radio) | Sub-6 GHz (600 MHz – 6 GHz) & mmWave (24 – 52 GHz) | Multi-gigabit speeds, ultra-low latency (~1 ms), and massive device density for IoT, AR/VR, and autonomous systems |
+
 #### WLAN Components
 
 1. End device with the capability to connect to Wi-Fi with a transmitter and a receiver.
