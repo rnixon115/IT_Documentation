@@ -47,6 +47,18 @@
 | 4G (LTE / LTE-Advanced) | 600 MHz – 2.6 GHz (varies by region) | All-IP packet-switched network delivering high-speed mobile broadband (tens to hundreds of Mbps) and low latency |
 | 5G (5G NR - New Radio) | Sub-6 GHz (600 MHz – 6 GHz) & mmWave (24 – 52 GHz) | Multi-gigabit speeds, ultra-low latency (~1 ms), and massive device density for IoT, AR/VR, and autonomous systems |
 
+### NFC Standards
+
+| NFC Standard | Radio Frequency | Description |
+| --- | --- | --- |
+| ISO/IEC 18092 (NFCIP-1) | 13.56 MHz | Core Near Field Communication standard defining peer-to-peer data exchange (up to 424 kbps) at distances under ~4 cm |
+| ISO/IEC 21481 (NFCIP-2) | 13.56 MHz | Specifies how NFC devices select and switch between communication modes (peer-to-peer, reader/writer, card emulation) |
+| ISO/IEC 14443 (Type A / Type B) | 13.56 MHz | Proximity smart card standard used for contactless payment cards (e.g., tap-to-pay) and access control badges |
+| ISO/IEC 15693 | 13.56 MHz | Vicinity card standard supporting slightly longer read ranges (up to ~1 meter) for inventory, library tags, and tracking |
+| FeliCa (JIS X 6319-4) | 13.56 MHz | High-speed contactless smart card standard (212 / 424 kbps) widely used in transit and mobile payments in Japan/Asia |
+
+
+
 #### WLAN Components
 
 1. End device with the capability to connect to Wi-Fi with a transmitter and a receiver.
