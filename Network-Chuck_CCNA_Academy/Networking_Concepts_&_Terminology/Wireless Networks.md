@@ -108,6 +108,21 @@ Authentication & Subscriber Database (HSS / UDM): Verifies SIM credentials, mana
 Mobility Management (MME / AMF): Handles handoffs (seamlessly transferring your connection from one cell tower to the next as you move).
 Gateways (SGW/PGW / UPF): Routes data traffic between the cellular network and the public internet or voice networks.
 
+#### NFC Components
+
+1. Hardware Components
+NFC Controller / Chip: Manages the 13.56 MHz radio signal, modulation, and communication protocols.
+Loop Antenna (Inductive Coil): A small copper coil inside the device or card that creates an electromagnetic field to transfer data (and power passive tags) via inductive coupling.
+Secure Element (SE) (Optional, used in payments/access): A tamper-resistant chip that securely stores sensitive data like credit card tokens or transit/access keys.
+2. Device Roles
+Active Device (Initiator / Reader): Powered device (e.g., smartphone or payment terminal) that generates the 13.56 MHz RF field.
+Passive Device (Target / NFC Tag): Unpowered tag, smart card, or key fob that draws power from the active device's RF field to send back its stored data. (Two active devices can also communicate peer-to-peer.)
+3. Data & Protocol Components
+NDEF (NFC Data Exchange Format): Standardized lightweight format used to structure data on NFC tags (e.g., URLs, text, or contact info).
+NFC Modes:
+Reader/Writer: Reads or writes data to passive NFC tags.
+Card Emulation: Lets a phone act like a contactless smart card (e.g., Apple Pay / Google Wallet).
+Peer-to-Peer (P2P): Exchanges data directly between two active NFC devices.
 
 ![image](https://github.com/user-attachments/assets/6db4f7dc-49df-4a59-a6d6-251aea7733a7)
 
