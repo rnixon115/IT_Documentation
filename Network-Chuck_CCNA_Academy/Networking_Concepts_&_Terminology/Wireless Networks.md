@@ -11,15 +11,15 @@
 2. Newer standards have been published to provide better performance by increasing speed and using Multiple-Input, Multiple-Output (MIMO) technology. MIMO requires the devices to have both input and output antennas to perform efficiently. Also, MIMO can use up to 8 transmitters or receivers to increase throughput.
 
 | IEEE Wireless Standard | Radio Frequency | Description |
-| :--------------------: | :-------------: | :---------: |
-| 802.11                 | 2.4 GHz         | Speed of up to 2 Mbps |
-| 802.11a                | 5 GHz           | Speed of up to 54 Mbps, small coverage area, less effective at penetrating building structures, and not interoperable with 802.11b and 802.11g  |
-| 802.11b                | 2.4 GHz         | Speed of up to 11 Mbps, longer range than 802.11a, and better at seeping through buildings |
-| 802.11g                | 2.4 GHz         | Speeds of up to 54 Mbps, backward compatible with 802.11b, and reduced bandwidth |
-| 802.11n                | 2.4 GHz & 5 GHz | Transmission rates from 150 Mbps to 600 Mbps with a distance of 70m (230 feet), AP's and client devices requiring multiple antennas for Multiple-Input, Multiple-Output technology |
-| 802.11ac               | 5 GHz           | Transmission rate from 450 Mbps to 1.3 Gbps (1300 Mbps), use up to eight antennas; backward compatible with 802.11a/n devices, with limited data rates |
-| 802.11ax               | 2.4 GHz & 5 GHz | Also known as Wi-Fi 6 or High-Efficiency Wireless (HEW), improved power efficiency, higher transmission rates, increased capacity, and handles many connected devices; will use 2.4 GHz, 5 GHz, or 1 GHz to 7 GHz when available; Wi-Fi 6E adds 6 GHz band to assist throughput in dense Wi-Fi areas |
-| 802.11be               | 2.4 GHz, 5 GHz, & 6 GHz | Also known as Wi-Fi 7 or Extremely High Throughput (EHT), delivers low latency, faster speeds, and reliability for AR/VR or 8K video |
+| --- | --- | --- |
+| 802.11 | 2.4 GHz | Speed of up to 2 Mbps |
+| 802.11a | 5 GHz | Speed of up to 54 Mbps, small coverage area, less effective at penetrating building structures, and not interoperable with 802.11b and 802.11g |
+| 802.11b | 2.4 GHz | Speed of up to 11 Mbps, longer range than 802.11a, and better at seeping through buildings |
+| 802.11g | 2.4 GHz | Speeds of up to 54 Mbps, backward compatible with 802.11b, and reduced bandwidth |
+| 802.11n | 2.4 GHz & 5 GHz | Transmission rates from 150 Mbps to 600 Mbps with a distance of 70m (230 feet), APs and client devices requiring multiple antennas for Multiple-Input, Multiple-Output technology |
+| 802.11ac | 5 GHz | Transmission rate from 450 Mbps to 1.3 Gbps (1300 Mbps), use up to eight antennas; backward compatible with 802.11a/n devices, with limited data rates |
+| 802.11ax | 2.4 GHz & 5 GHz | Also known as Wi-Fi 6 or High-Efficiency Wireless (HEW), improved power efficiency, higher transmission rates, increased capacity, and handles many connected devices; uses 2.4 GHz, 5 GHz, or 1 GHz to 7 GHz when available; Wi-Fi 6E adds 6 GHz band to assist throughput in dense Wi-Fi areas |
+| 802.11be | 2.4 GHz, 5 GHz, & 6 GHz | Also known as Wi-Fi 7 or Extremely High Throughput (EHT), delivers low latency, faster speeds, and reliability for AR/VR or 8K video |
 
 #### WLAN Components
 
@@ -46,7 +46,7 @@
 - An Autonomous AP is a standalone device that is set up in a SOHO setup, small office, or organizational event. Typically, you can set up an autonomous AP via a GUI or CLI interface, and it doesn't need to be managed by a centralized system.
 - ![image](https://github.com/user-attachments/assets/ccc83e61-52e5-45d2-99c3-62892ee4a0e5)
 - A Controller-Based AP is a centralized system that controls APs in an office or campus-wide area. Each AP is a lightweight AP (LAP) because it uses the Lightweight Access Point Protocol (LWAPP) to communicate with a WLAN Controller (WLC). The WLAN Controller automatically manages and configures each AP in a network.
-- <img width="788" height="663" alt="image" src="https://github.com/user-attachments/assets/1e2a1136-bad8-4558-a203-e0d628c87819" />
+- ![image](https://github.com/user-attachments/assets/1e2a1136-bad8-4558-a203-e0d628c87819)
 - Example: [TP-Link Omada APs](https://www.omadanetworks.com/us/landing/omada-access-point/)
 
 ##### Common Problems & Solutions to WLAN
