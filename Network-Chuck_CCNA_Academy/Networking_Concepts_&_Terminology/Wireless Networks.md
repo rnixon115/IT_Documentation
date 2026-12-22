@@ -6,6 +6,7 @@
 - The Wireless Fidelity (802.11) standard was created by the Institute of Electrical and Electronics Engineers; the organization is responsible for networking standards. The organization was founded in February 1980, which led to the creation of the 802 (year, month). 802.11 is the standard number for wireless local area network technologies.
 Bluetooth (802.15.1): A short-range wireless technology that uses radio waves (2.4 GHz) to connect personal devices—such as headphones, keyboards, and smartphones—over a Wireless Personal Area Network (WPAN) without needing cables.
 Cellular(3rd Generation Partnership Project (3GDPP)): A long-range wireless technology that provides wide-area network coverage by dividing geographic regions into "cells," each served by a fixed base station (cell tower) to support mobile voice and data communication.
+NFC (Near Field Communication): A very short-range wireless technology (typically a few centimeters) that enables two devices to exchange data when brought close together or tapped, commonly used for contactless payments and access badges.
 
 ### 802.11 Standard
 
