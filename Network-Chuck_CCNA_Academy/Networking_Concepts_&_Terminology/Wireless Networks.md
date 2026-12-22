@@ -68,15 +68,18 @@
 
 #### WLAN Components
 
-1. End device with the capability to connect to Wi-Fi with a transmitter and a receiver.
-2. Wireless Network Interface Card.
-3. If a device doesn't have an integrated Wireless NIC, then a USB wireless adapter is needed.
-4. Many devices such as Smartphones, Tablets, Laptops, smart thermostats, etc have a built-in Wireless antenna.
-5. An access point provides the 802.11 standard.
-6. A switch provides ports for wired LAN devices.
-7. A router provides access to other networks.
+1. Hardware & Infrastructure Components
+Wireless Access Point (AP): Broadcasts the wireless signal (SSID) and bridges wireless devices to the wired Ethernet network.
+Wireless Client / Station (STA): End devices with a Wireless Network Interface Card (WNIC) and antenna (e.g., laptops, smartphones, IoT devices) that connect to the AP.
+Wireless LAN Controller (WLC) (Enterprise): Centrally manages, configures, and monitors multiple APs across a building or campus.
+Switch & Router: Connects the APs to the wired LAN (often supplying power via PoE – Power over Ethernet) and routes traffic to the internet or other networks.
+2. Logical & Protocol Components
+SSID (Service Set Identifier): The human-readable Wi-Fi network name that clients scan for and connect to.
+BSSID (Basic Service Set Identifier): The MAC address of the AP's wireless radio, uniquely identifying that specific AP.
+Radio Channels & Bands: Specific frequencies (2.4 GHz, 5 GHz, or 6 GHz) divided into channels to minimize interference between nearby APs.
+3. Security Components
+Encryption & Authentication (WPA2 / WPA3): Protects wireless traffic from eavesdropping and verifies authorized users (using a pre-shared key or an enterprise RADIUS server via 802.1X).
 
-##### Wireless Settings
 
 ![image](https://github.com/user-attachments/assets/6db4f7dc-49df-4a59-a6d6-251aea7733a7)
 
