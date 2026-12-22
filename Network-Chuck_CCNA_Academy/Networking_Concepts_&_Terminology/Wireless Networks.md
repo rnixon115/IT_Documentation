@@ -7,6 +7,7 @@
 Bluetooth (802.15.1): A short-range wireless technology that uses radio waves (2.4 GHz) to connect personal devices—such as headphones, keyboards, and smartphones—over a Wireless Personal Area Network (WPAN) without needing cables.
 Cellular(3rd Generation Partnership Project (3GDPP)): A long-range wireless technology that provides wide-area network coverage by dividing geographic regions into "cells," each served by a fixed base station (cell tower) to support mobile voice and data communication.
 NFC (Near Field Communication): A very short-range wireless technology (typically a few centimeters) that enables two devices to exchange data when brought close together or tapped, commonly used for contactless payments and access badges.
+Zigbee: A low-power, low-data-rate wireless mesh networking standard (based on IEEE 802.15.4) designed for IoT and smart home devices like sensors, smart lights, and thermostats.
 
 ### 802.11 Standard
 
