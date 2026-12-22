@@ -124,6 +124,21 @@ Reader/Writer: Reads or writes data to passive NFC tags.
 Card Emulation: Lets a phone act like a contactless smart card (e.g., Apple Pay / Google Wallet).
 Peer-to-Peer (P2P): Exchanges data directly between two active NFC devices.
 
+### Zigbee Components
+
+1. Network Device Roles (Mesh Topology)
+Zigbee Coordinator (ZC): The single "brain" of the network; it starts the network, assigns addresses, manages security keys, and often bridges Zigbee to Wi-Fi/Ethernet (e.g., a smart home hub).
+Zigbee Router (ZR): Mains-powered devices (e.g., smart bulbs, smart plugs) that perform their normal function and relay/forward data for other devices to extend the mesh network's range.
+Zigbee End Device (ZED): Low-power, usually battery-operated devices (e.g., door sensors, thermostats) that sleep most of the time and only talk to their parent Router or Coordinator.
+2. Hardware Components
+IEEE 802.15.4 Radio Transceiver & Antenna: Sends and receives low-power radio signals (typically on 2.4 GHz, or 915/868 MHz).
+Microcontroller (MCU): Runs the Zigbee protocol stack and handles device logic (reading sensors, toggling switches).
+3. Protocol & Security Components
+Zigbee Stack & Profiles: Built on top of IEEE 802.15.4, handling mesh routing (self-healing paths) and standardized device behaviors (e.g., lighting, HVAC, locks).
+Trust Center & AES-128 Encryption: Usually handled by the Coordinator to authenticate joining devices and encrypt all mesh traffic.
+
+#### Wireless Settings
+
 ![image](https://github.com/user-attachments/assets/6db4f7dc-49df-4a59-a6d6-251aea7733a7)
 
 - Network Mode determines the technology standard being used. Devices that comply with the 802.11 AP standard can achieve maximum transmission speed. If the AP is set up with only one mode, devices must be able to connect to that specific mode. One Service Set Identifier maps to a VLAN in an office environment. Also, several AP's can have the same SSID depending on how they're configured.
