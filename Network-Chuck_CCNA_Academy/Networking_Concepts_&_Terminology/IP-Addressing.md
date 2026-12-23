@@ -223,11 +223,11 @@
   3. Private addresses get translated into public addresses by network address translation (NAT), which is a 1:1.
   4. Private addresses can also be translated via port address translation (PAT), which is a MANY:1 and uses the transport layer.
 
-| Network Address and Prefix | Private Address Range |
-| :------------------------: | :-------------------: |
-| 10.0.0.0/8 | 10.0.0.0 - 10.255.255.255 |
-| 172.16.0.0/12 | 172.16.0.0 - 172.31.255.255 |
-| 192.168.0.0/16 | 192.168.0.0 - 192.168.255.255 |
+   | Network Address and Prefix | Private Address Range |
+   | :------------------------: | :-------------------: |
+   | 10.0.0.0/8 | 10.0.0.0 - 10.255.255.255 |
+   | 172.16.0.0/12 | 172.16.0.0 - 172.31.255.255 |
+   | 192.168.0.0/16 | 192.168.0.0 - 192.168.255.255 |
 
 #### IPv4 Address Delivery Methods
 
