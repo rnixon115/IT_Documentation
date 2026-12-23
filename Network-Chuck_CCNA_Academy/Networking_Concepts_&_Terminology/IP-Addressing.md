@@ -153,26 +153,25 @@
   2. The host address tells the router which device this IP address belongs to.
   3. The broadcast address allows devices to acquire resources by pinging the network.
 
-###### Example of Private Network Addresses
+### Example of Private Network Addresses
 
-| Subnet Mask | Private Network Address | Host Address | Broadcast Address |
-| :---------: | :---------------------: | :----------: | :---------------: |
-| 255.255.255.0 | 192.168.100.0 | 192.168.100.10       | 192.168.100.255   |
-| 255.255.0.0   | 172.16.0.0    | 172.16.100.10        | 172.16.255.255    |
-| 255.0.0.0     | 10.0.0.0      | 10.32.1.15           | 10.255.255.255    | 
+| Subnet Mask   | Private Network Address | Host Address   | Broadcast Address |
+| :-----------: | :---------------------: | :------------: | :---------------: |
+| 255.255.255.0 | 192.168.100.0           | 192.168.100.10 | 192.168.100.255   |
+| 255.255.0.0   | 172.16.0.0              | 172.16.100.10  | 172.16.255.255    |
+| 255.0.0.0     | 10.0.0.0                | 10.32.1.15     | 10.255.255.255    |
 
+- The IPv4 address limit was reached back in the late 90s since an IPv4 address has 32 bits; the max capacity is approximately 4,294,967,296, or 2^32. So, the Internet Engineering Task Force (IETF) created IPv6 addresses to address this.
 
- - The IPv4 address limit was reached back in the late 90s since an IPv4 address has 32 bits; the max capacity is approximately 4,294,967,296, or 2^32. So, the Internet Engineering Task Force (IETF) created IPv6 addresses to address this. 
-
-#### IPv6 Address
+## IPv6 Address
 
 - An IPv6 address has 128 bits, represented in hexadecimal format. Each hexadecimal digit is a nibble (4 bits), and 4 hexadecimal digits total 16 bits. There are 16 hexadecimal values, and each hexadecimal digit is called a hextets.
 
-| IPv6 Address, Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Compressed | 
+| IPv6 Address, Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Hextets | Compressed |
 | :-------------------: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :--------: |
-| 2001 | 0DB8 | 0000 | 1111 | 0000 | 0000 | 0000 | 0200 | 2001:DB8:0:1111::200 | 
+| 2001 | 0DB8 | 0000 | 1111 | 0000 | 0000 | 0000 | 0200 | 2001:DB8:0:1111::200 |
 | FE80 | 0000 | 0000 | 0000 | 0123 | 4567 | 89AB | CDEF | FE80::123:4567:89AB:CDEF |
-| FF02 | 0000 | 0000 | 0000 | 0000 | 0000 | 0000 | 0001 | FF02::1 | 
+| FF02 | 0000 | 0000 | 0000 | 0000 | 0000 | 0000 | 0001 | FF02::1 |
 
 - There are two rules to help minimize the size of an IPv6 address.
   1. Omit leading 0s
