@@ -103,10 +103,5 @@ There are two types of virtualization: Type-1 Hypervisor and Type-2 Hypervisor.
 - A Type-2 Hypervisor runs on top of the host OS and acts as a guest platform. The guest can use resources, but the host OS controls which resources it can use.
 
   ![Type-2 hypervisor](https://github.com/user-attachments/assets/46da3c73-3cdd-4edd-8b4c-3f9659eeef08)
+
 - A Type-1 Hypervisor runs on bare metal or hardware. This allows multiple instances to run on a machine without passing through the host operating system.
-
-  ![Type-1 hypervisor](https://github.com/user-attachments/assets/9c60a096-a5af-458c-b637-56b8af094362)
-
-- A Type-2 Hypervisor runs on top of the host operating system and acts as a guest platform. The guest can use resources, but only the host controls which resources it can use.
-
-  ![Type-2 hypervisor](https://github.com/user-attachments/assets/46da3c76-3cdd-4edd-8b4c-3f9659eeef08)
