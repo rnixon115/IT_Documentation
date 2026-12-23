@@ -1,14 +1,14 @@
 # IT_Documentation
 
-### Network-Chuck_CCNA_Academy
+## Network-Chuck_CCNA_Academy
 
 1. Showcases topics that I learned in Network-Chuck Academy. 🥇
 2. Podman_Tutorials is on hold at the moment but will be updated soon. 📈
-   
-### My Journey in the IT world 
+
+### My Journey in the IT world
 
 1. So, I earned my bachelor's degree in IT from East Tennessee State University on May 10th, 2025. 👨‍🎓
-2. I received my CCST certification from Cisco on December 12, 2026. 
+2. I received my CCST certification from Cisco on December 12, 2026.
 3. I'm currently working at Canon USA as a Tech Support Rep I. 🧑‍💻
 4. My goal to achieve in IT is to become a network engineer. I enjoy working with networking technologies and understand the importance of networking in our society.
 5. Projects
