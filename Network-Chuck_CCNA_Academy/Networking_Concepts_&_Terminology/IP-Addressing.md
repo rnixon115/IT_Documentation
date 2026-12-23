@@ -253,7 +253,7 @@
      | 192.168.0.10 | Joe | RECEIVE |
      | 192.168.0.1 | Router | NULL |
 
-  3. **BROADCAST:** A device floods the network with all 1s, or 255.255.255.255. The device is new to the network or is searching for a resource and does not know who to ask.
+  2. **BROADCAST:** A device floods the network with all 1s, or 255.255.255.255. The device is new to the network or is searching for a resource and does not know who to ask.
 
      | IPv4 Addresses | HOST | BROADCAST |
      | :------------: | :--: | :-----: |
