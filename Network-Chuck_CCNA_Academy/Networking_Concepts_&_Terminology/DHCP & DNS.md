@@ -55,7 +55,7 @@
 #### DHCPv6
 
 1. **Stateless DHCPv6 with SLAAC:**
-   - A router can be configured to respond to router solicitation (RS) messages with router advertisements (RA) with SLAAC. 
+   - A router can be configured to respond to router solicitation (RS) messages with router advertisements (RA) with SLAAC.
         1. A Client will send a router solicitation message to all IPv6 routers.
         2. The router will send out a router advertisement message to all IPv6 nodes with SLAAC and DHCPv6. The router advertisement response includes the prefix, prefix length, and default gateway. DNS information will come from the DHCPv6 server.
         3. The Client sends out a solicit message to all DHCPv6 servers to obtain DNS info.
