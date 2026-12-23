@@ -181,104 +181,110 @@
   2. When there's a sequence of 0s
      - 0000 0000 0000 can be represented as :: in the IPv6 address.
 
-#### Static Addressing
+### Static Addressing
 
-  - Static addresses do not change when configured properly. A static address is more reliable than a dynamic address because devices on the network may not immediately detect changes. This can cause issues until devices synchronize with the network change. 
-  - An IP address is used to identify the device on the network.
-  - A subnet mask is used to identify which network an IP address is associated with.
-  - The default gateway is used by devices to connect to the internet or other networks.
-  - Optional values can vary depending on the software managing the network on the client device. Domain Name System (DNS) is a common option for client devices, and you can also use an alternative DNS. 
+- Static addresses do not change when configured properly. A static address is more reliable than a dynamic address because devices on the network may not immediately detect changes. This can cause issues until devices synchronize with the network change.
+- An IP address is used to identify the device on the network.
+- A subnet mask is used to identify which network an IP address is associated with.
+- The default gateway is used by devices to connect to the internet or other networks.
+- Optional values can vary depending on the software managing the network on the client device. Domain Name System (DNS) is a common option for client devices, and you can also use an alternative DNS.
 
-  - <img width="628" height="713" alt="image" src="https://github.com/user-attachments/assets/efe4e143-ec1d-4e19-8f08-24cd4b3c1d04" />
-  - <img width="628" height="522" alt="image" src="https://github.com/user-attachments/assets/adf04ccf-64eb-44d4-b41f-ee894757680f" />
+- ![Static addressing configuration](https://github.com/user-attachments/assets/efe4e143-ec1d-4e19-8f08-24cd4b3c1d04)
+- ![Static addressing settings](https://github.com/user-attachments/assets/adf04ccf-64eb-44d4-b41f-ee894757680f)
 
- #### Dynamic Addressing
- 
- - Dynamic addressing is much simpler than static addressing because it automatically configures an IP address for the device. Dynamic addressing uses Dynamic Host Configuration Protocol (DHCP) or Bootstrap Protocol.
-     
- - Note: DHCP & DNS.md talks more about how DHCP works. 😄 [DHCP&DNS](https://github.com/rnixon115/IT_Documentation/blob/main/Network-Chuck_CCNA_Academy/Networking_Concepts_%26_Terminology/DHCP%20%26%20DNS.md)
+### Dynamic Addressing
 
-  #### Subnetting
+- Dynamic addressing is much simpler than static addressing because it automatically configures an IP address for the device. Dynamic addressing uses Dynamic Host Configuration Protocol (DHCP) or Bootstrap Protocol.
 
-  | Dotted-Decimal Notation | Slash Notation | 
-  | :---------------------: | :------------: | 
-  | 255.255.255.0 | /24 | 
-  | 255.255.0.0   | /16 |
-  | 255.240.0.0   | /12 | 
-  | 255.0.0.0     | /8  |
+- Note: DHCP & DNS.md talks more about how DHCP works. 😄 [DHCP&DNS](https://github.com/rnixon115/IT_Documentation/blob/main/Network-Chuck_CCNA_Academy/Networking_Concepts_%26_Terminology/DHCP%20%26%20DNS.md)
 
-  - Slash notation is another way of figuring out the subnet mask by how many bits are flipped.
-  - IPv4 subnet mask plays a critical role in networking.
-      1. Identifying Boundaries: Helps intermediary devices to know if a packet belongs to a LAN or to another network.
-      2. Efficient IP Address Management: Subnet masks can allocate IP addresses efficiently and improve scalability by dividing an IP network into smaller segments.
-      3. Enhances Security: Dividing networks into subnets groups together devices, which improves security and reduces traffic.
-      4. Improves Performance: A structured subnet minimizes congestion, and devices communicate under the same subnet mask unless routing to other networks is needed.
-      5. Supports Network Design: Organizations use subnetting to segment networks for departments, services, regions, and to make network administration easier.
-   
-  #### Private & Public Addresses
+#### Subnetting
 
-  - There are two types of logical addresses: internal & external.
-      1. Private addresses can be used only within the scope of a local area network. To access the Internet, private addresses must be translated into public addresses. 
-      2. Public addresses can be used outside the scope of a local area network. Public addresses are routed globally over the Internet.
-      3. Private addresses get translated into public addresses by network address translation (NAT), which is a 1:1.
-      4. Private addresses can also be translated via port address translation (PAT), which is a MANY:1 and uses the transport layer.
+| Dotted-Decimal Notation | Slash Notation |
+| :---------------------: | :------------: |
+| 255.255.255.0 | /24 |
+| 255.255.0.0 | /16 |
+| 255.240.0.0 | /12 |
+| 255.0.0.0 | /8 |
 
-  | Network Address and Prefix | Private Address Range |
-  | :------------------------: | :-------------------: | 
-  | 10.0.0.0/8                 | 10.0.0.0 - 10.255.255.255 | 
-  | 172.16.0.0/12              | 172.16.0.0 - 172.16.255.255 |
-  | 192.168.0.0/16             | 192.168.0.0 - 192.168.255.255 |
+- Slash notation is another way of figuring out the subnet mask by how many bits are flipped.
+- IPv4 subnet mask plays a critical role in networking.
+  1. Identifying Boundaries: Helps intermediary devices to know if a packet belongs to a LAN or to another network.
+  2. Efficient IP Address Management: Subnet masks can allocate IP addresses efficiently and improve scalability by dividing an IP network into smaller segments.
+  3. Enhances Security: Dividing networks into subnets groups together devices, which improves security and reduces traffic.
+  4. Improves Performance: A structured subnet minimizes congestion, and devices communicate under the same subnet mask unless routing to other networks is needed.
+  5. Supports Network Design: Organizations use subnetting to segment networks for departments, services, regions, and to make network administration easier.
 
-  #### Types of IPv4 Addresses
+#### Private & Public Addresses
 
-  - There are three methods for IPv4 addresses traversing networks
-      1. UNICAST: A sender on a network will send out packets to a recipient using a unicast address.
-         | IPv4 Addresses | HOST | UNICAST |
-         | :------------: | :--: | :-----: | 
-         | 192.168.0.30   | Bob  | NULL
-         | 192.168.0.40   | Canon | CANON: SRC_IP: 192.168.0.40; to DST_IP: 192.168.0.10; | 
-         | 192.168.0.10   | Joe | RECEIVE |
-         | 192.168.0.1    | Router | NULL | 
-         
-      3. MULTICAST: A sender will send a multicast address to multiple recipients. Multicast also reduces traffic by sending to select recipients rather than broadcasting. IPv4 reserves the 224.0.0.0 to 239.255.255.255 range for multicast.
-         | IPv4 Addresses | HOST | MULTICAST |
-         | :------------: | :--: | :-----: | 
-         | 192.168.0.30   | Bob  | RECEIVE | 
-         | 192.168.0.40   | Canon | CANON: SRC_IP: 192.168.0.40; to DST_IP: 192.168.0.10, 192.168.0.30; | 
-         | 192.168.0.10   | Joe | RECEIVE |
-         | 192.168.0.1    | Router | NULL | 
-      5. BROADCAST: A device will flood the network with all 1s, or 255.255.255.255. The device is new to the network or is searching for a resource and doesn't know who to ask.
-         | IPv4 Addresses | HOST | BROADCAST |
-         | :------------: | :--: | :-----: | 
-         | 192.168.0.30   | Bob  | RECEIVE | 
-         | 192.168.0.40   | Canon | CANON: SRC_IP: 192.168.0.40 OR 0.0.0.0 IF NO IP ADDRESS; to DST_IP: 255.255.255.255; | 
-         | 192.168.0.10   | Joe | RECEIVE |
-         | 192.168.0.1    | Router | RECEIVE | 
-   
-   #### Types of IPv6 Addresses
+- There are two types of logical addresses: internal & external.
+  1. Private addresses can be used only within the scope of a local area network. To access the Internet, private addresses must be translated into public addresses.
+  2. Public addresses can be used outside the scope of a local area network. Public addresses are routed globally over the Internet.
+  3. Private addresses get translated into public addresses by network address translation (NAT), which is a 1:1.
+  4. Private addresses can also be translated via port address translation (PAT), which is a MANY:1 and uses the transport layer.
 
-   - IPv6 has three different types of addresses: UNICAST, MULTICAST, and ANYCAST.
-     1. UNICAST:
-          - An IPv6 unicast address uniquely identifies a specific interface on an IPv6-enabled device.
-     2. MULTICAST:
-          - An IPv6 multicast address is utilized to transmit a single IPv6 packet to multiple recipients.
-     3. ANYCAST:
-          - An IPv6 anycast address functions as a distinct type of IPv6 unicast address that can be allocated to several devices. When a packet is sent to an anycast address, it is intelligently routed to the nearest device associated with that address.
-      4. Unlike IPv4, IPv6 does not have a broadcast address. However, IPv6 all-nodes multicast addresses have the same result.
+| Network Address and Prefix | Private Address Range |
+| :------------------------: | :-------------------: |
+| 10.0.0.0/8 | 10.0.0.0 - 10.255.255.255 |
+| 172.16.0.0/12 | 172.16.0.0 - 172.31.255.255 |
+| 192.168.0.0/16 | 192.168.0.0 - 192.168.255.255 |
 
-  #### Recognizing Global Unicast Address (GUA) Vs Link-Local Address (LLA)
+#### IPv4 Address Delivery Methods
 
-  - An IPv6 unicast address identifies an interface on an IPv6-enabled device. A packet sent to a unicast address is received by the interface that is assigned that address. An IPv6 address must be a unicast address, similar to an IPv4 address. The destination IPv6 address can be a unicast or multicast address.
-  - <img width="1029" height="764" alt="image" src="https://github.com/user-attachments/assets/8998a896-5dd5-4a72-923f-fa6f28796c92" />
-  - Global Unicast Address (GUA): Is similar to a public IPv4 address and is a globally unique, internet-routable address. A Global Unicast Address can be assigned automatically or statically.
-  - <img width="1297" height="704" alt="image" src="https://github.com/user-attachments/assets/d3bb625d-1dd2-4a2d-8439-19d97b875465" />
-  -  Link-Local Address (LLA): Is similar to a private IPv4 address, and the device must be IPv6-enabled and can communicate on the same link. The Link-Local Address must be unique because the link isn't routable. Note: Routers will not forward Link-Local addresses. 
-  -  <img width="1069" height="735" alt="image" src="https://github.com/user-attachments/assets/246d9ad1-4d36-4282-b66e-ab806641beb7" />
-  
+- There are three methods for IPv4 addresses traversing networks:
 
+  1. **UNICAST:** A sender on a network sends packets to a recipient using a unicast address.
 
-     
-   
-  
-  
+     | IPv4 Addresses | HOST | UNICAST |
+     | :------------: | :--: | :-----: |
+     | 192.168.0.30 | Bob | NULL |
+     | 192.168.0.40 | Canon | CANON: SRC_IP: 192.168.0.40; DST_IP: 192.168.0.10; |
+        | 192.168.0.10 | Joe | RECEIVE |
+        | 192.168.0.1 | Router | NULL |
 
+   > **Note:** In real multicast, the destination IP (DST_IP) is a multicast group address (such as 224.0.0.1), not a list of individual unicast addresses. Hosts that have joined the multicast group will receive the packet.
+
+  1. **MULTICAST:** A sender sends a multicast address to multiple recipients. Multicast reduces traffic by sending to selected recipients rather than broadcasting. IPv4 reserves the address range from 224.0.0.0 to 239.255.255.255 exclusively for multicast traffic.
+
+     | IPv4 Addresses | HOST | MULTICAST |
+     | :------------: | :--: | :-----: |
+     | 192.168.0.30 | Bob | RECEIVE |
+     | 192.168.0.40 | Canon | CANON: SRC_IP: 192.168.0.40; DST_IP: 224.0.0.1; |
+     | 192.168.0.10 | Joe | RECEIVE |
+     | 192.168.0.1 | Router | NULL |
+
+  3. **BROADCAST:** A device floods the network with all 1s, or 255.255.255.255. The device is new to the network or is searching for a resource and does not know who to ask.
+
+     | IPv4 Addresses | HOST | BROADCAST |
+     | :------------: | :--: | :-----: |
+     | 192.168.0.30 | Bob | RECEIVE |
+     | 192.168.0.40 | Canon | CANON: SRC_IP: 192.168.0.40; if the sender does not have an IP address (e.g., during DHCP discovery), SRC_IP: 0.0.0.0; DST_IP: 255.255.255.255; |
+     | 192.168.0.10 | Joe | RECEIVE |
+     | 192.168.0.1 | Router | RECEIVE |
+
+#### Types of IPv6 Addresses
+
+- IPv6 has several types of addresses: UNICAST, MULTICAST, ANYCAST, and Unique Local Addresses (ULAs).
+  1. **UNICAST:**
+     - An IPv6 unicast address uniquely identifies a specific interface on an IPv6-enabled device.
+  2. **MULTICAST:**
+     - An IPv6 multicast address is used to transmit a single IPv6 packet to multiple recipients.
+  3. **ANYCAST:**
+     - An IPv6 anycast address is a distinct type of IPv6 unicast address that can be assigned to multiple devices. When a packet is sent to an anycast address, it is routed to the nearest device associated with that address.
+  4. **Unique Local Address (ULA):**
+     - ULAs are similar to private IPv4 addresses and are used for local communications within a site or organization. They are not routable on the global Internet and typically begin with the prefix `fc00::/7`.
+- Unlike IPv4, IPv6 does not have a broadcast address. Instead, IPv6 uses all-nodes multicast addresses to reach all devices on a local link; however, this is not a direct replacement for broadcast, as multicast requires explicit group membership and is handled differently by network devices.
+
+#### Recognizing Global Unicast Address (GUA) vs. Link-Local Address (LLA)
+
+- An IPv6 unicast address identifies an interface on an IPv6-enabled device. A packet sent to a unicast address is received by the interface assigned that address. An IPv6 address must be a unicast address, similar to an IPv4 address. The destination IPv6 address can be a unicast or multicast address.
+
+![IPv6 address overview](https://github.com/user-attachments/assets/8998a896-5dd5-4a72-923f-fa6f28796c92)
+
+- **Global Unicast Address (GUA):** Similar to a public IPv4 address, a GUA is globally unique and internet-routable. A GUA can be assigned automatically or statically.
+
+![GUA address format](https://github.com/user-attachments/assets/d3bb625d-1dd2-4a2d-8439-19d97b875465)
+
+- **Link-Local Address (LLA):** Similar to a private IPv4 address, an LLA is used for communication on the same link. It must be unique on the local link because it is not routable. Routers do not forward LLAs.
+
+![LLA address format](https://github.com/user-attachments/assets/246d9ad1-4d36-4282-b66e-ab806641beb7)
