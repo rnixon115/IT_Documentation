@@ -74,4 +74,4 @@ The physical layer is about the *hardware instead of software*, so problems can 
 2. Crimping
 3. Punching down
 4. Running a loopback test
-5. Swapping Network Interface cards.
+5. Swapping Network Interface cards
