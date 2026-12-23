@@ -217,17 +217,21 @@
 
 #### Private & Public Addresses
 
-- There are two types of logical addresses: internal & external.
-  1. Private addresses can be used only within the scope of a local area network. To access the Internet, private addresses must be translated into public addresses.
-  2. Public addresses can be used outside the scope of a local area network. Public addresses are routed globally over the Internet.
-  3. Private addresses get translated into public addresses by network address translation (NAT), which is a 1:1.
-  4. Private addresses can also be translated via port address translation (PAT), which is a MANY:1 and uses the transport layer.
+- **Private IP addresses** are used for communication within a local network, such as a home, school, or organization. They are not routable on the public Internet and can be reused across different private networks. Private IPv4 addresses are defined by the following ranges:
 
-   | Network Address and Prefix | Private Address Range |
-   | :------------------------: | :-------------------: |
-   | 10.0.0.0/8 | 10.0.0.0 - 10.255.255.255 |
-   | 172.16.0.0/12 | 172.16.0.0 - 172.31.255.255 |
-   | 192.168.0.0/16 | 192.168.0.0 - 192.168.255.255 |
+  | Network Address and Prefix | Private Address Range |
+  | :------------------------: | :-------------------: |
+  | 10.0.0.0/8 | 10.0.0.0 - 10.255.255.255 |
+  | 172.16.0.0/12 | 172.16.0.0 - 172.31.255.255 |
+  | 192.168.0.0/16 | 192.168.0.0 - 192.168.255.255 |
+
+- **Public IP addresses** are assigned to devices or networks that communicate over the Internet. Unlike private addresses, public addresses must be globally unique and can be routed across public networks. An Internet service provider (ISP) typically assigns the public address used by a network.
+
+- The main difference is their **scope**: private addresses operate only within local networks, while public addresses identify networks and devices on the Internet. Private addresses may also be used by many organizations because they are translated before traffic is sent to the Internet.
+
+- A router commonly uses **Network Address Translation (NAT)** or **Port Address Translation (PAT)** to allow private devices to access public networks:
+  - **NAT** maps a private IP address to a public IP address, often using a one-to-one relationship.
+  - **PAT**, also called NAT overload, allows many private devices to share one public IP address by tracking each session with a unique source port at the transport layer.
 
 #### IPv4 Address Delivery Methods
 
